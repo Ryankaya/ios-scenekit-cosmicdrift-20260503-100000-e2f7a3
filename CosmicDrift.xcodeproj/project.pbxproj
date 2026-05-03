@@ -1,0 +1,390 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09D770A1288FF8E97DF6B9B5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 672A2190FA038373BBD73D92 /* Assets.xcassets */; };
+		369A7E13C107767379082C96 /* HUDOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6741B72D6E52179F7F66D39A /* HUDOverlayView.swift */; };
+		45E452CB9866BF5C7873ACE7 /* BodyListSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F82DF0468D4B742CD347AFCD /* BodyListSheet.swift */; };
+		5D5C3F871EC9418B40DD681F /* CelestialBody.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4486638F88E94B7C1A2EA900 /* CelestialBody.swift */; };
+		6C9BBE77DD389F34A6165F57 /* ControlPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A89C50F6FAD433C3E08E539 /* ControlPanelView.swift */; };
+		7ECDB34BD8DAB04686B2DA1B /* SceneKitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 696694E996BBE25E3D517D61 /* SceneKitView.swift */; };
+		8C7230B86C31381AC56FA4B0 /* PhysicsConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEC1E5D083D6593527E15353 /* PhysicsConstants.swift */; };
+		9CC3AB487EBA1E7FCF61334F /* CosmicScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3EB764685DCFE8CA70BB2AE /* CosmicScene.swift */; };
+		B0AEDFB67AEC1345B85BD4AF /* CelestialBodyNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3197CAFB85F36A3A6E3CCC60 /* CelestialBodyNode.swift */; };
+		BC2B479E6A0B5721CC63BB04 /* CosmicViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEEC7253B44097C22E1B384D /* CosmicViewModel.swift */; };
+		E322DE978634FBFD02F1B9E8 /* CosmicDriftApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F39692666F35653238706FE1 /* CosmicDriftApp.swift */; };
+		FF0615039F4902D0E5B1D4C3 /* CosmicView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 814AE7D007225113E7D1B9CE /* CosmicView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2A89C50F6FAD433C3E08E539 /* ControlPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlPanelView.swift; sourceTree = "<group>"; };
+		2CE47C7B4206DB9A92B7D4AF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3197CAFB85F36A3A6E3CCC60 /* CelestialBodyNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialBodyNode.swift; sourceTree = "<group>"; };
+		4486638F88E94B7C1A2EA900 /* CelestialBody.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CelestialBody.swift; sourceTree = "<group>"; };
+		46F77DD867C0B32B1AADE86E /* CosmicDrift.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CosmicDrift.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		672A2190FA038373BBD73D92 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6741B72D6E52179F7F66D39A /* HUDOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HUDOverlayView.swift; sourceTree = "<group>"; };
+		696694E996BBE25E3D517D61 /* SceneKitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneKitView.swift; sourceTree = "<group>"; };
+		814AE7D007225113E7D1B9CE /* CosmicView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmicView.swift; sourceTree = "<group>"; };
+		A9109D7045110CF1120BC539 /* CosmicDrift.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CosmicDrift.entitlements; sourceTree = "<group>"; };
+		AEEC7253B44097C22E1B384D /* CosmicViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmicViewModel.swift; sourceTree = "<group>"; };
+		DEC1E5D083D6593527E15353 /* PhysicsConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhysicsConstants.swift; sourceTree = "<group>"; };
+		E3EB764685DCFE8CA70BB2AE /* CosmicScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmicScene.swift; sourceTree = "<group>"; };
+		F39692666F35653238706FE1 /* CosmicDriftApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CosmicDriftApp.swift; sourceTree = "<group>"; };
+		F82DF0468D4B742CD347AFCD /* BodyListSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyListSheet.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0F8CB588FF19C61740784633 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4486638F88E94B7C1A2EA900 /* CelestialBody.swift */,
+				DEC1E5D083D6593527E15353 /* PhysicsConstants.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		157101146345A1835E2017E2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				46F77DD867C0B32B1AADE86E /* CosmicDrift.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		17199B8B2CFBD5E23A45A843 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F39692666F35653238706FE1 /* CosmicDriftApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		306E310CA0BAE62CD97E482B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				AEEC7253B44097C22E1B384D /* CosmicViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		56938168B741D74659735770 = {
+			isa = PBXGroup;
+			children = (
+				8DDE5382FC1F2C00CFB7546D /* CosmicDrift */,
+				157101146345A1835E2017E2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8DDE5382FC1F2C00CFB7546D /* CosmicDrift */ = {
+			isa = PBXGroup;
+			children = (
+				672A2190FA038373BBD73D92 /* Assets.xcassets */,
+				A9109D7045110CF1120BC539 /* CosmicDrift.entitlements */,
+				2CE47C7B4206DB9A92B7D4AF /* Info.plist */,
+				17199B8B2CFBD5E23A45A843 /* App */,
+				0F8CB588FF19C61740784633 /* Models */,
+				F208A3A469E1C68952D23BA1 /* Scene */,
+				306E310CA0BAE62CD97E482B /* ViewModels */,
+				BCAB10C436B452AC634606AD /* Views */,
+			);
+			path = CosmicDrift;
+			sourceTree = "<group>";
+		};
+		BCAB10C436B452AC634606AD /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F82DF0468D4B742CD347AFCD /* BodyListSheet.swift */,
+				2A89C50F6FAD433C3E08E539 /* ControlPanelView.swift */,
+				814AE7D007225113E7D1B9CE /* CosmicView.swift */,
+				6741B72D6E52179F7F66D39A /* HUDOverlayView.swift */,
+				696694E996BBE25E3D517D61 /* SceneKitView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F208A3A469E1C68952D23BA1 /* Scene */ = {
+			isa = PBXGroup;
+			children = (
+				3197CAFB85F36A3A6E3CCC60 /* CelestialBodyNode.swift */,
+				E3EB764685DCFE8CA70BB2AE /* CosmicScene.swift */,
+			);
+			path = Scene;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7A871AD8BE296059195DC718 /* CosmicDrift */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7C9DDC2E7E88056E0CB63A0A /* Build configuration list for PBXNativeTarget "CosmicDrift" */;
+			buildPhases = (
+				515D9F2069A2DA732539A0B2 /* Sources */,
+				E158C7C9EFE17BD1F06A8E64 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CosmicDrift;
+			packageProductDependencies = (
+			);
+			productName = CosmicDrift;
+			productReference = 46F77DD867C0B32B1AADE86E /* CosmicDrift.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		86E0DEAF2A0D9173F1E5C1FD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					7A871AD8BE296059195DC718 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 5E28E9D3B840E5257FD6140D /* Build configuration list for PBXProject "CosmicDrift" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 56938168B741D74659735770;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7A871AD8BE296059195DC718 /* CosmicDrift */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E158C7C9EFE17BD1F06A8E64 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09D770A1288FF8E97DF6B9B5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		515D9F2069A2DA732539A0B2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				45E452CB9866BF5C7873ACE7 /* BodyListSheet.swift in Sources */,
+				5D5C3F871EC9418B40DD681F /* CelestialBody.swift in Sources */,
+				B0AEDFB67AEC1345B85BD4AF /* CelestialBodyNode.swift in Sources */,
+				6C9BBE77DD389F34A6165F57 /* ControlPanelView.swift in Sources */,
+				E322DE978634FBFD02F1B9E8 /* CosmicDriftApp.swift in Sources */,
+				9CC3AB487EBA1E7FCF61334F /* CosmicScene.swift in Sources */,
+				FF0615039F4902D0E5B1D4C3 /* CosmicView.swift in Sources */,
+				BC2B479E6A0B5721CC63BB04 /* CosmicViewModel.swift in Sources */,
+				369A7E13C107767379082C96 /* HUDOverlayView.swift in Sources */,
+				8C7230B86C31381AC56FA4B0 /* PhysicsConstants.swift in Sources */,
+				7ECDB34BD8DAB04686B2DA1B /* SceneKitView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0864998FFBFA1623DA4BEA4E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		36149DDBE1F64A51FC582779 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CosmicDrift/CosmicDrift.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = CosmicDrift/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.cosmicdrift;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C7F9AF6E52EB83479485B292 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		C94482C4FE5D6195FFE80193 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CosmicDrift/CosmicDrift.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = CosmicDrift/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.cosmicdrift;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5E28E9D3B840E5257FD6140D /* Build configuration list for PBXProject "CosmicDrift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0864998FFBFA1623DA4BEA4E /* Debug */,
+				C7F9AF6E52EB83479485B292 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7C9DDC2E7E88056E0CB63A0A /* Build configuration list for PBXNativeTarget "CosmicDrift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C94482C4FE5D6195FFE80193 /* Debug */,
+				36149DDBE1F64A51FC582779 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 86E0DEAF2A0D9173F1E5C1FD /* Project object */;
+}
